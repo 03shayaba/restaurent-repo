@@ -88,7 +88,7 @@ export default function ContactSection() {
               <img
                 src="/visit-dining.jpg"
                 alt="Warm red-accented dining table at Moon Light The Farm Retreat"
-                className="h-[360px] w-full object-cover sm:h-[430px]"
+                className="h-[300px] w-full object-cover sm:h-[380px] lg:h-[430px]"
               />
               <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/25 via-transparent to-transparent" />
             </div>
@@ -220,10 +220,10 @@ export default function ContactSection() {
                   </div>
 
                   {/* Action Buttons */}
-                  <div className="flex flex-wrap items-center gap-3 pt-1">
+                  <div className="flex flex-col sm:flex-row sm:flex-wrap items-stretch sm:items-center gap-3 pt-1">
                     <button
                       type="submit"
-                      className="inline-flex cursor-pointer items-center gap-2 rounded-full bg-red-700 px-6 py-3 text-sm font-semibold text-white shadow-sm transition hover:bg-red-800"
+                      className="inline-flex cursor-pointer items-center justify-center gap-2 rounded-full bg-red-700 px-6 py-3 text-sm font-semibold text-white shadow-sm transition hover:bg-red-800"
                     >
                       <Calendar className="h-4 w-4" />
                       Send Request
@@ -234,7 +234,7 @@ export default function ContactSection() {
                       href={quickWhatsAppUrl}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="inline-flex items-center gap-2 rounded-full border border-stone-200 bg-white px-6 py-3 text-sm font-semibold text-stone-800 transition hover:border-stone-300 hover:bg-stone-50"
+                      className="inline-flex items-center justify-center gap-2 rounded-full border border-stone-200 bg-white px-6 py-3 text-sm font-semibold text-stone-800 transition hover:border-stone-300 hover:bg-stone-50"
                     >
                       <MessageCircle className="h-4 w-4 text-emerald-600" />
                       Chat on WhatsApp

@@ -127,7 +127,7 @@ export default function LocationSection() {
           />
           <div
             aria-hidden="true"
-            className="absolute inset-0 bg-gradient-to-r from-black/25 via-[#240907]/90 to-[#1a0706]"
+            className="absolute inset-0 bg-gradient-to-t from-[#1a0706]/95 via-[#240907]/85 to-[#1a0706]/60 md:bg-gradient-to-r md:from-black/25 md:via-[#240907]/90 md:to-[#1a0706]"
           />
 
           <div className="relative grid grid-cols-1 items-center gap-6 px-6 py-10 sm:px-10 md:grid-cols-12 md:py-12">

@@ -62,7 +62,7 @@ export default function HeroSection() {
   return (
     <section
       id="home"
-      className="relative h-screen min-h-[640px] max-h-[920px] flex items-center justify-center overflow-hidden bg-stone-900 text-white select-none"
+      className="relative min-h-[580px] h-[92vh] sm:h-screen sm:min-h-[640px] max-h-[920px] flex items-center justify-center overflow-hidden bg-stone-900 text-white select-none"
     >
       {/* Bright, Appetizing Full-Color Food & Orchard Slides */}
       {HERO_SLIDES.map((s, idx) => (
@@ -84,7 +84,7 @@ export default function HeroSection() {
         type="button"
         onClick={prevSlide}
         aria-label="Previous slide"
-        className="absolute left-4 sm:left-8 top-1/2 -translate-y-1/2 z-20 w-10 h-10 rounded-full bg-white/15 hover:bg-red-700 text-white flex items-center justify-center backdrop-blur-sm transition-colors cursor-pointer"
+        className="hidden sm:flex absolute left-4 sm:left-8 top-1/2 -translate-y-1/2 z-20 w-10 h-10 rounded-full bg-white/15 hover:bg-red-700 text-white items-center justify-center backdrop-blur-sm transition-colors cursor-pointer"
       >
         <ChevronLeft className="w-5 h-5" />
       </button>
@@ -93,34 +93,34 @@ export default function HeroSection() {
         type="button"
         onClick={nextSlide}
         aria-label="Next slide"
-        className="absolute right-4 sm:right-8 top-1/2 -translate-y-1/2 z-20 w-10 h-10 rounded-full bg-white/15 hover:bg-red-700 text-white flex items-center justify-center backdrop-blur-sm transition-colors cursor-pointer"
+        className="hidden sm:flex absolute right-4 sm:right-8 top-1/2 -translate-y-1/2 z-20 w-10 h-10 rounded-full bg-white/15 hover:bg-red-700 text-white items-center justify-center backdrop-blur-sm transition-colors cursor-pointer"
       >
         <ChevronRight className="w-5 h-5" />
       </button>
 
       {/* Centered Typography */}
-      <div className="relative z-10 max-w-4xl mx-auto px-10 sm:px-14 text-center pt-12">
-        <span className="inline-block px-4 py-1.5 rounded-full bg-red-700/90 text-white text-[11px] uppercase tracking-[0.24em] font-semibold mb-5 shadow-md">
+      <div className="relative z-10 max-w-4xl mx-auto px-5 sm:px-14 text-center pt-14 sm:pt-12">
+        <span className="inline-block px-3.5 py-1.5 rounded-full bg-red-700/90 text-white text-[10px] sm:text-[11px] uppercase tracking-[0.18em] sm:tracking-[0.24em] font-semibold mb-4 sm:mb-5 shadow-md">
           {slide.eyebrow}
         </span>
 
-        <h1 className="font-sans text-3xl sm:text-5xl lg:text-[54px] font-bold uppercase tracking-[0.12em] leading-[1.15] text-white drop-shadow-md">
+        <h1 className="font-sans text-2xl sm:text-5xl lg:text-[54px] font-bold uppercase tracking-[0.06em] sm:tracking-[0.12em] leading-[1.18] sm:leading-[1.15] text-white drop-shadow-md">
           {slide.title}
         </h1>
 
-        <div className="w-16 h-[3px] bg-red-600 mx-auto my-6" />
+        <div className="w-16 h-[3px] bg-red-600 mx-auto my-5 sm:my-6" />
 
-        <p className="font-sans text-base sm:text-xl text-white/95 max-w-2xl mx-auto leading-relaxed drop-shadow">
+        <p className="font-sans text-sm sm:text-xl text-white/95 max-w-2xl mx-auto leading-relaxed drop-shadow">
           {slide.subtitle}
         </p>
 
-        <div className="mt-9 flex flex-wrap items-center justify-center gap-4">
+        <div className="mt-7 sm:mt-9 flex flex-col sm:flex-row items-center justify-center gap-3 sm:gap-4">
           {slide.ctaHref === 'whatsapp' ? (
             <a
               href={whatsappUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 bg-red-700 hover:bg-red-600 text-white text-xs uppercase tracking-[0.18em] font-semibold px-8 py-4 rounded-md shadow-xl transition-colors"
+              className="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-red-700 hover:bg-red-600 text-white text-xs uppercase tracking-[0.18em] font-semibold px-7 sm:px-8 py-3.5 sm:py-4 rounded-md shadow-xl transition-colors"
             >
               {slide.ctaLabel}
               <ArrowUpRight className="w-4 h-4" />
@@ -128,7 +128,7 @@ export default function HeroSection() {
           ) : (
             <a
               href={slide.ctaHref}
-              className="inline-flex items-center gap-2 bg-red-700 hover:bg-red-600 text-white text-xs uppercase tracking-[0.18em] font-semibold px-8 py-4 rounded-md shadow-xl transition-colors"
+              className="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-red-700 hover:bg-red-600 text-white text-xs uppercase tracking-[0.18em] font-semibold px-7 sm:px-8 py-3.5 sm:py-4 rounded-md shadow-xl transition-colors"
             >
               {slide.ctaLabel}
               <ArrowUpRight className="w-4 h-4" />
@@ -139,7 +139,7 @@ export default function HeroSection() {
             href={whatsappUrl}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center gap-2 border border-white/75 hover:border-white bg-black/25 hover:bg-black/45 text-white text-xs uppercase tracking-[0.18em] font-semibold px-7 py-4 rounded-md backdrop-blur-sm transition-colors"
+            className="w-full sm:w-auto inline-flex items-center justify-center gap-2 border border-white/75 hover:border-white bg-black/25 hover:bg-black/45 text-white text-xs uppercase tracking-[0.18em] font-semibold px-7 py-3.5 sm:py-4 rounded-md backdrop-blur-sm transition-colors"
           >
             Book a Table
           </a>
