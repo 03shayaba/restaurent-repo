@@ -81,19 +81,13 @@ export default function GalleryPage() {
                 onClick={() => setLightbox({ type: 'image', ...item })}
                 className="group text-left focus:outline-none cursor-pointer"
               >
-                <div className="rounded-xl overflow-hidden bg-stone-200 aspect-[4/3]">
+                <div className="rounded-2xl overflow-hidden bg-stone-200 aspect-[4/3] shadow-xs">
                   <img
                     src={item.image}
                     alt={item.title}
                     loading="lazy"
                     className="w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-500"
                   />
-                </div>
-                <div className="mt-2.5 flex items-center justify-between">
-                  <h3 className="text-sm font-medium text-stone-900">
-                    {item.title}
-                  </h3>
-                  <span className="text-xs text-stone-400">{item.category}</span>
                 </div>
               </button>
             ))}

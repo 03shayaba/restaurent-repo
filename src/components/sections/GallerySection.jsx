@@ -62,23 +62,9 @@ export default function GallerySection() {
                 loading="lazy"
                 className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
               />
-              <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/75 via-black/15 to-transparent" />
               <span className="absolute right-3.5 top-3.5 flex h-8 w-8 items-center justify-center rounded-full border border-white/40 bg-black/35 text-white backdrop-blur-xs transition group-hover:bg-red-700 group-hover:border-red-700">
                 <Search className="h-3.5 w-3.5" />
               </span>
-              <div className="absolute bottom-4 left-4 right-4 flex items-end justify-between gap-3">
-                <div>
-                  <h3 className="text-sm font-bold text-white sm:text-base">
-                    {featuredItem.title}
-                  </h3>
-                  <p className="mt-0.5 text-xs text-stone-300">
-                    {featuredItem.category}
-                  </p>
-                </div>
-                <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full border border-white/40 bg-white/15 text-white backdrop-blur-xs transition group-hover:bg-red-700 group-hover:border-red-700">
-                  <ArrowRight className="h-3.5 w-3.5" />
-                </span>
-              </div>
             </button>
           )}
 
@@ -95,13 +81,6 @@ export default function GallerySection() {
                 loading="lazy"
                 className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
               />
-              <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent opacity-0 transition-opacity duration-300 group-hover:opacity-100" />
-              <div className="pointer-events-none absolute bottom-3 left-3 right-3 flex items-center justify-between text-white opacity-0 transition-opacity duration-300 group-hover:opacity-100">
-                <span className="text-xs font-semibold drop-shadow">{item.title}</span>
-                <span className="rounded-full bg-black/50 px-2 py-0.5 text-[10px] backdrop-blur-xs">
-                  {item.category}
-                </span>
-              </div>
             </button>
           ))}
         </div>

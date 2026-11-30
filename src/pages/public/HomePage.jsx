@@ -6,7 +6,7 @@ import AboutSection from '../../components/sections/AboutSection';
 import MenuSection from '../../components/sections/MenuSection';
 import OffersSection from '../../components/sections/OffersSection';
 import GallerySection from '../../components/sections/GallerySection';
-import EventsSection from '../../components/sections/EventsSection';
+// import EventsSection from '../../components/sections/EventsSection';
 // import TestimonialsSection from '../../components/sections/TestimonialsSection';
 import LocationSection from '../../components/sections/LocationSection';
 import ContactSection from '../../components/sections/ContactSection';
@@ -21,7 +21,7 @@ export default function HomePage() {
         <MenuSection />
         <OffersSection />
         <GallerySection />
-        <EventsSection />
+        {/* <EventsSection /> */}
         {/* <TestimonialsSection /> */}
         <ContactSection />
         <LocationSection />
