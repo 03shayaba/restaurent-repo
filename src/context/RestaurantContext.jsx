@@ -1,4 +1,4 @@
-import { createContext, useContext, useEffect } from 'react';
+import { createContext, useContext, useEffect, useState } from 'react';
 import { useLocalStorage } from '../hooks/useLocalStorage';
 import {
   INITIAL_SITE_SETTINGS,
@@ -22,7 +22,7 @@ export function RestaurantProvider({ children }) {
     }
   }, [settings, setSettings]);
   const [menuItems, setMenuItems] = useLocalStorage(
-    'moonlight_menu_v6',
+    'moonlight_menu_v9',
     INITIAL_MENU_ITEMS
   );
 
@@ -35,6 +35,12 @@ export function RestaurantProvider({ children }) {
     'moonlight_offers_v2',
     INITIAL_OFFERS
   );
+
+  useEffect(() => {
+    if (offers.length < INITIAL_OFFERS.length) {
+      setOffers(INITIAL_OFFERS);
+    }
+  }, [offers.length, setOffers]);
   const [gallery, setGallery] = useLocalStorage(
     'moonlight_gallery_v3',
     INITIAL_GALLERY
@@ -53,6 +59,46 @@ export function RestaurantProvider({ children }) {
     'rw_admin_auth_v1',
     false
   );
+  const [cart, setCart] = useLocalStorage('rw_cart_v1', []);
+  const [cartOpen, setCartOpen] = useState(false);
+
+  const addToCart = (item) => {
+    setCart((prev) => {
+      const existing = prev.find((c) => c.id === item.id);
+      if (existing) {
+        return prev.map((c) =>
+          c.id === item.id ? { ...c, qty: c.qty + 1 } : c
+        );
+      }
+      return [
+        ...prev,
+        {
+          id: item.id,
+          name: item.name,
+          price: Number(item.price) || 0,
+          image: item.image,
+          qty: 1,
+        },
+      ];
+    });
+  };
+
+  const updateCartQty = (id, delta) => {
+    setCart((prev) =>
+      prev
+        .map((c) => (c.id === id ? { ...c, qty: c.qty + delta } : c))
+        .filter((c) => c.qty > 0)
+    );
+  };
+
+  const removeFromCart = (id) => {
+    setCart((prev) => prev.filter((c) => c.id !== id));
+  };
+
+  const clearCart = () => setCart([]);
+
+  const cartCount = cart.reduce((sum, item) => sum + item.qty, 0);
+  const cartTotal = cart.reduce((sum, item) => sum + item.price * item.qty, 0);
 
   // Settings
   const updateSettings = (updates) => {
@@ -153,6 +199,15 @@ export function RestaurantProvider({ children }) {
         deleteInquiry,
         isAdminAuthed,
         setIsAdminAuthed,
+        cart,
+        cartOpen,
+        setCartOpen,
+        addToCart,
+        updateCartQty,
+        removeFromCart,
+        clearCart,
+        cartCount,
+        cartTotal,
         resetAllData,
       }}
     >

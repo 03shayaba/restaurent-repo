@@ -1,7 +1,7 @@
 import { useMemo } from 'react';
 import { Link } from 'react-router-dom';
 import { useRestaurant } from '../../context/RestaurantContext';
-import { buildWhatsAppUrl, formatPrice } from '../../utils/whatsapp';
+import { formatPrice } from '../../utils/whatsapp';
 
 export default function MenuSection() {
   const { menuItems, settings } = useRestaurant();
@@ -55,23 +55,12 @@ export default function MenuSection() {
 
         {/* 5-Column Circular Dish Showcase */}
         <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-5 sm:gap-8 lg:gap-6 items-start">
-          {showcaseItems.map((item) => {
-            const orderUrl = buildWhatsAppUrl(
-              settings.whatsappNumber,
-              `Hi ${settings.restaurantName}, I'd like to order: ${item.name} (${formatPrice(
-                item.price,
-                settings.currency
-              )}).`
-            );
-
-            return (
-              <a
-                key={item.id}
-                href={orderUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="group flex flex-col items-center text-center"
-              >
+          {showcaseItems.map((item) => (
+            <Link
+              key={item.id}
+              to={`/menu/${item.id}`}
+              className="group flex flex-col items-center text-center"
+            >
                 {/* Circular Dish Image with Highlighted Red Ring */}
                 <div className="w-32 h-32 sm:w-40 sm:h-40 lg:w-44 lg:h-44 rounded-full p-1 border-4 border-red-600 group-hover:border-red-400 group-hover:scale-105 transition-all duration-300 shadow-[0_10px_30px_rgba(0,0,0,0.75)] bg-stone-900 overflow-hidden">
                   <img
@@ -103,9 +92,8 @@ export default function MenuSection() {
                 <span className="mt-3 text-xl font-extrabold text-red-400">
                   {formatPrice(item.price, settings.currency)}
                 </span>
-              </a>
-            );
-          })}
+              </Link>
+          ))}
         </div>
 
         {/* Bottom Note & Full Menu Link */}

@@ -65,11 +65,11 @@ export const INITIAL_MENU_ITEMS = [
   { id: 'lm4', name: 'Chicken Chilly', category: 'Light Moments', price: 150, description: 'Crispy chicken tossed in fiery Indo-Chinese garlic, soy, and capsicum sauce.', image: IMG_NONVEG, isVeg: false, featured: false, inStock: true },
   { id: 'lm5', name: 'Chicken Tikka', category: 'Light Moments', price: 150, description: 'Tender boneless chicken marinated in yogurt & spices, roasted in tandoor.', image: IMG_TANDOOR, isVeg: false, featured: false, inStock: true },
   { id: 'lm6', name: 'Chicken Seek Kebab', category: 'Light Moments', price: 180, description: 'Skewered minced chicken kebabs seasoned with herbs and smoky spices.', image: IMG_NONVEG, isVeg: false, featured: false, inStock: true },
-  { id: 'lm7', name: 'Chicken Lolypop', category: 'Light Moments', price: 200, description: 'Crispy drumettes glazed in tangy Schezwan-garlic sauce.', image: '/dish2.jpg', isVeg: false, featured: true, inStock: true },
+  { id: 'lm7', name: 'Chicken Lolypop', category: 'Light Moments', price: 200, description: 'Crispy drumettes glazed in tangy Schezwan-garlic sauce.', image: 'https://images.unsplash.com/photo-1626082927389-6cd097cdc6ec?auto=format&fit=crop&w=800&q=80', isVeg: false, featured: false, inStock: true },
   { id: 'lm8', name: 'Tandoori Chicken', category: 'Light Moments', price: 300, description: 'Whole-spiced chicken roasted over charcoal embers with mint chutney.', image: IMG_NONVEG, isVeg: false, featured: true, inStock: true },
 
   // Light Moments — Veg
-  { id: 'lm9', name: 'Veg. Momo', category: 'Light Moments', price: 30, description: 'Steamed vegetable dumplings served with fiery red chilli garlic dip.', image: IMG_SNACKS, isVeg: true, featured: false, inStock: true },
+  { id: 'lm9', name: 'Momo', category: 'Light Moments', price: 30, description: 'Steamed vegetable dumplings served with fiery red chilli garlic dip.', image: '/dish.jpg', isVeg: true, featured: true, inStock: true },
   { id: 'lm10', name: 'Veg. Roll', category: 'Light Moments', price: 40, description: 'Spiced mixed-veggie stuffing rolled in a golden pan-tossed paratha.', image: IMG_SNACKS, isVeg: true, featured: false, inStock: true },
   { id: 'lm11', name: 'French Fry', category: 'Light Moments', price: 50, description: 'Golden crisp potato fries lightly dusted with house seasoning.', image: IMG_SNACKS, isVeg: true, featured: false, inStock: true },
   { id: 'lm12', name: 'Pav Bhaji', category: 'Light Moments', price: 50, description: 'Buttery spiced vegetable mash served with toasted soft pav buns.', image: IMG_RICE, isVeg: true, featured: false, inStock: true },
@@ -93,16 +93,17 @@ export const INITIAL_MENU_ITEMS = [
   { id: 'lm30', name: 'Sweet Corn Chilly', category: 'Light Moments', price: 160, description: 'Crispy fried golden sweet corn kernels tossed with chillies and herbs.', image: IMG_SNACKS, isVeg: true, featured: false, inStock: true },
 
   // Truly Light
-  { id: 'tl1', name: 'Papdi Chaat', category: 'Truly Light', price: 30, description: 'Crisp wafers topped with spiced potatoes, chilled curd, and tangy chutneys.', image: '/dish.jpg', isVeg: true, featured: true, inStock: true },
+  { id: 'tl1', name: 'Papdi Chaat', category: 'Truly Light', price: 30, description: 'Crisp wafers topped with spiced potatoes, chilled curd, and tangy chutneys.', image: 'https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&fit=crop&w=800&q=80', isVeg: true, featured: false, inStock: true },
   { id: 'tl2', name: 'Dahi Vada', category: 'Truly Light', price: 40, description: 'Soft lentil dumplings soaked in creamy yogurt with tamarind & roasted cumin.', image: IMG_SNACKS, isVeg: true, featured: false, inStock: true },
   { id: 'tl3', name: 'Veg. Noodle', category: 'Truly Light', price: 40, description: 'Wok-tossed street-style noodles loaded with crunchy seasonal vegetables.', image: IMG_NOODLES, isVeg: true, featured: false, inStock: true },
   { id: 'tl4', name: 'Poha', category: 'Truly Light', price: 50, description: 'Light flattened rice tempered with mustard seeds, curry leaves, and peanuts.', image: IMG_RICE, isVeg: true, featured: false, inStock: true },
   { id: 'tl5', name: 'Paneer Noodle', category: 'Truly Light', price: 60, description: 'Stir-fried noodles tossed with soft spiced paneer cubes and veggies.', image: IMG_NOODLES, isVeg: true, featured: false, inStock: true },
   { id: 'tl6', name: 'Egg Noodle', category: 'Truly Light', price: 60, description: 'Savory wok-tossed noodles with scrambled egg and spring onions.', image: IMG_NOODLES, isVeg: false, featured: false, inStock: true },
   { id: 'tl7', name: 'Chicken Noodle', category: 'Truly Light', price: 80, description: 'Smoky stir-fried noodles tossed with tender chicken strips and sauces.', image: IMG_NOODLES, isVeg: false, featured: false, inStock: true },
+  { id: 'tl8', name: 'Hakka Noodle', category: 'Truly Light', price: 70, description: 'Stir-fried noodles with fresh veggies, flavourful spices & authentic taste.', image: IMG_NOODLES, isVeg: true, featured: false, inStock: true },
 
   // Ready To Eat
-  { id: 'rte1', name: 'Rajma Chawal', category: 'Ready To Eat', price: 70, description: 'Homestyle slow-cooked red kidney beans curry served with steamed basmati rice.', image: '/dish3.png', isVeg: true, featured: true, inStock: true },
+  { id: 'rte1', name: 'Rajma Chawal', category: 'Ready To Eat', price: 70, description: 'Homestyle slow-cooked red kidney beans curry served with steamed basmati rice.', image: IMG_RICE, isVeg: true, featured: false, inStock: true },
   { id: 'rte2', name: 'Chhola Chawal', category: 'Ready To Eat', price: 70, description: 'Spiced Punjabi chickpea curry paired with fragrant steamed rice.', image: IMG_RICE, isVeg: true, featured: false, inStock: true },
   { id: 'rte3', name: 'Kadhi Chawal', category: 'Ready To Eat', price: 70, description: 'Tangy yogurt-besan curry with pakoras served over hot steamed rice.', image: IMG_RICE, isVeg: true, featured: false, inStock: true },
 
@@ -111,16 +112,17 @@ export const INITIAL_MENU_ITEMS = [
   { id: 'mcn2', name: 'Chicken Masala', category: 'Main Course', price: 150, description: 'Succulent chicken pieces cooked in aromatic roasted masala.', image: IMG_NONVEG, isVeg: false, featured: false, inStock: true },
   { id: 'mcn3', name: 'Kadhai Chicken', category: 'Main Course', price: 150, description: 'Chicken tossed with bell peppers, onions, and crushed coriander seeds.', image: IMG_NONVEG, isVeg: false, featured: false, inStock: true },
   { id: 'mcn4', name: 'Chicken Handi', category: 'Main Course', price: 150, description: 'Slow-cooked earthen pot chicken with rich Mughlai spices.', image: IMG_NONVEG, isVeg: false, featured: false, inStock: true },
-  { id: 'mcn5', name: 'Butter Chicken', category: 'Main Course', price: 150, description: 'Tandoori chicken simmered in velvety tomato-butter makhani gravy.', image: IMG_NONVEG, isVeg: false, featured: false, inStock: true },
+  { id: 'mcn5', name: 'Butter Chicken', category: 'Main Course', price: 150, description: 'Tandoori chicken simmered in velvety tomato-butter makhani gravy.', image: '/dish3.png', isVeg: false, featured: true, inStock: true },
   { id: 'mcn6', name: 'Chicken Dopyaja', category: 'Main Course', price: 150, description: 'Tender chicken cooked with double caramelized onions and whole spices.', image: IMG_NONVEG, isVeg: false, featured: false, inStock: true },
   { id: 'mcn7', name: 'Chicken Kolhapuri', category: 'Main Course', price: 150, description: 'Fiery Maharashtrian-style chicken curry with roasted red chillies.', image: IMG_NONVEG, isVeg: false, featured: false, inStock: true },
   { id: 'mcn8', name: 'Jungli Chicken', category: 'Main Course', price: 200, description: 'Rustic smoky chicken preparation with bold country-style spices.', image: IMG_NONVEG, isVeg: false, featured: false, inStock: true },
   { id: 'mcn9', name: 'Mutton Curry', category: 'Main Course', price: 250, description: 'Slow-braised tender mutton in traditional spiced gravy.', image: IMG_NONVEG, isVeg: false, featured: false, inStock: true },
   { id: 'mcn10', name: 'Mutton Masala', category: 'Main Course', price: 250, description: 'Rich, thick-gravy mutton cooked with freshly ground garam masala.', image: IMG_NONVEG, isVeg: false, featured: false, inStock: true },
-  { id: 'mcn11', name: 'Mutton Rogan Josh', category: 'Main Course', price: 250, description: 'Kashmiri-style braised mutton infused with aromatic spices.', image: IMG_NONVEG, isVeg: false, featured: false, inStock: true },
+  { id: 'mcn11', name: 'Mutton Rogan Josh', category: 'Main Course', price: 250, description: 'Kashmiri-style braised mutton infused with aromatic spices.', image: '/dish2.jpg', isVeg: false, featured: true, inStock: true },
   { id: 'mcn12', name: 'Mutton Korma', category: 'Main Course', price: 250, description: 'Royal Mughlai mutton simmered in cashew, yogurt, and saffron gravy.', image: IMG_NONVEG, isVeg: false, featured: false, inStock: true },
   { id: 'mcn13', name: 'Mutton Ishtu', category: 'Main Course', price: 250, description: 'Slow-cooked mutton stew with whole spices and caramelized onions.', image: IMG_NONVEG, isVeg: false, featured: false, inStock: true },
   { id: 'mcn14', name: 'Jungli Mutton', category: 'Main Course', price: 300, description: 'Signature rustic mutton slow-cooked with smoky spices.', image: IMG_NONVEG, isVeg: false, featured: false, inStock: true },
+  { id: 'mcn15', name: 'Handi Mutton', category: 'Main Course', price: 280, description: 'Slow-cooked earthen pot mutton simmered in rich aromatic spices.', image: IMG_NONVEG, isVeg: false, featured: true, inStock: true },
 
   // Main Course — Veg
   { id: 'mcv1', name: 'Dal Tadka/Fry', category: 'Main Course', price: 80, description: 'Yellow lentils tempered with ghee, cumin, garlic, and red chilli.', image: IMG_RICE, isVeg: true, featured: false, inStock: true },
@@ -192,6 +194,30 @@ export const INITIAL_OFFERS = [
     image: '/gal10.jpg',
     active: true,
   },
+  {
+    id: 'o4',
+    title: 'Buy 4 Get 1 Free — Noodles & Rolls',
+    subtitle: 'Order 4, Get 5',
+    badge: 'FREE OFFER',
+    promoCode: 'GET5FREE',
+    validUntil: 'Limited Period Offer',
+    description:
+      'Order 4 Veg Noodles & Get 5, or Order 4 Egg Rolls & Get 5 — more value for family & friends.',
+    image: IMG_NOODLES,
+    active: true,
+  },
+  {
+    id: 'o5',
+    title: 'Buy 3 Get 1 Free — Masala Specials',
+    subtitle: 'Order 3, Get 4',
+    badge: 'FREE OFFER',
+    promoCode: 'MASALA4',
+    validUntil: 'Limited Period Offer',
+    description:
+      'Order 3 Paneer Masala, Chicken Masala, or Mutton Masala & Get 4 plates at no extra cost.',
+    image: IMG_NONVEG,
+    active: true,
+  },
 ];
 
 export const INITIAL_GALLERY = [
@@ -231,7 +257,6 @@ export const GALLERY_VIDEOS = [
   { id: 'v11', title: 'Family Gathering', category: 'Events', src: '/videos/v11.mp4' },
   { id: 'v12', title: 'Orchard Dining Experience', category: 'Ambience', src: '/videos/v12.mp4' },
   { id: 'v13', title: 'Evening Lanterns & Lawns', category: 'Ambience', src: '/videos/v13.mp4' },
-  { id: 'v14', title: 'Special Event Decor', category: 'Events', src: '/videos/v14.mp4' },
   { id: 'v15', title: 'Weekend Vibes', category: 'Ambience', src: '/videos/v15.mp4' },
   { id: 'v16', title: 'Wedding & Reception Space', category: 'Events', src: '/videos/v16.mp4' },
   { id: 'v17', title: 'Moon Light Memories', category: 'Ambience', src: '/videos/v17.mp4' },

@@ -22,7 +22,7 @@ const EVENT_PACKAGES = [
   {
     icon: Cake,
     tag: 'Birthdays',
-    image: '/gal5.jpg',
+    image: 'https://images.unsplash.com/photo-1464349153735-7db50ed83c84?auto=format&fit=crop&w=900&q=80',
     title: 'Birthday Celebrations',
     desc: 'Private mango-orchard lawn seating, custom multi-cuisine menu, and dedicated space for kids & family games.',
     highlights: ['Private Orchard Lawn', 'Custom Kids & Family Menu', 'Decor Friendly'],
@@ -30,7 +30,7 @@ const EVENT_PACKAGES = [
   {
     icon: Heart,
     tag: 'Anniversaries',
-    image: '/gal17.jpeg',
+    image: 'https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=900&q=80',
     title: 'Anniversary Dinners',
     desc: 'Warm evening lights, quiet orchard privacy, and curated Indian, Mughlai & Tandoori platters for couples and families.',
     highlights: ['Warm Evening Ambience', 'Curated Multi-Course Dining', 'Private Table Setup'],
@@ -38,7 +38,7 @@ const EVENT_PACKAGES = [
   {
     icon: Sparkles,
     tag: 'Weddings',
-    image: '/gal13.jpg',
+    image: 'https://images.unsplash.com/photo-1511795409834-ef04bbd61622?auto=format&fit=crop&w=900&q=80',
     title: 'Destination Marriages',
     desc: 'Sprawling 100+ tree orchard venue ideal for intimate haldi, mehendi, reception dinners, and family gatherings.',
     highlights: ['100+ Tree Spacious Venue', 'Haldi, Mehendi & Receptions', 'Full Catering Support'],
@@ -200,7 +200,7 @@ export default function OffersPage() {
                 <span className="w-8 h-px bg-red-700/40" />
               </div>
               <h2 className="font-sans text-3xl sm:text-4xl font-bold text-stone-900">
-                Celebrate Under the Mango Trees
+                Make Every Celebration <span className="text-red-700">Unforgettable</span>
               </h2>
             </div>
 
