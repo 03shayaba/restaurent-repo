@@ -63,7 +63,7 @@ export default function AboutPage() {
       <Navbar />
 
       {/* 1. Warm Crimson Hero Banner */}
-      <section className="relative pt-36 pb-20 bg-[#240907] text-white text-center overflow-hidden">
+      <section className="relative pt-28 sm:pt-36 pb-14 sm:pb-20 bg-[#240907] text-white text-center overflow-hidden">
         <img
           src="/visit-dining.jpg"
           alt={settings.restaurantName}
@@ -83,7 +83,7 @@ export default function AboutPage() {
             A Mango Orchard Retreat Built for Families &amp; Celebrations
           </h1>
           <p className="mt-4 text-base sm:text-lg text-stone-200 leading-relaxed">
-            {settings.tagline} &mdash; Ram Pur, Nayachak, Bihar.
+            {settings.tagline} &mdash; Lalokitta, Rampur, Bhagalpur, Bihar.
           </p>
         </div>
       </section>
@@ -135,7 +135,7 @@ export default function AboutPage() {
                   </p>
                 </div>
                 <h2 className="font-sans text-3xl sm:text-4xl font-bold text-stone-900 leading-tight">
-                  Where Nature, Privacy &amp; Good Food Come Together
+                  {settings.aboutTitle}
                 </h2>
                 <p className="mt-4 text-stone-600 text-sm sm:text-base leading-relaxed">
                   {settings.aboutDescription}
@@ -307,7 +307,7 @@ export default function AboutPage() {
                   <div className="mt-1 flex flex-wrap items-center gap-x-4 gap-y-1 text-xs sm:text-sm text-stone-600">
                     <span className="inline-flex items-center gap-1">
                       <MapPin className="w-3.5 h-3.5 text-red-700" />
-                      Ram Pur, Nayachak, Bihar 813222
+                      {settings.address}
                     </span>
                     <a
                       href={`tel:${settings.phone}`}

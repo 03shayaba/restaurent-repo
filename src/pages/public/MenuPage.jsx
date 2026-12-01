@@ -25,10 +25,12 @@ export default function MenuPage() {
           if (!item.inStock || item.category !== cat) return false;
           if (vegOnly && !item.isVeg) return false;
           if (search.trim()) {
-            const q = search.toLowerCase();
+            const normalize = (str) =>
+              str.toLowerCase().replace(/[.\-_]/g, ' ').replace(/\s+/g, ' ').trim();
+            const q = normalize(search);
             return (
-              item.name.toLowerCase().includes(q) ||
-              item.description.toLowerCase().includes(q)
+              normalize(item.name).includes(q) ||
+              normalize(item.description).includes(q)
             );
           }
           return true;
@@ -43,7 +45,7 @@ export default function MenuPage() {
       <Navbar />
 
       {/* Warm Crimson Hero Banner */}
-      <section className="relative pt-36 pb-20 bg-[#240907] text-white text-center overflow-hidden">
+      <section className="relative pt-28 sm:pt-36 pb-14 sm:pb-20 bg-[#240907] text-white text-center overflow-hidden">
         <img
           src="/visit-dining.jpg"
           alt="Menu Banner"
@@ -51,33 +53,33 @@ export default function MenuPage() {
         />
         <div className="absolute inset-0 bg-gradient-to-b from-[#290907]/75 via-[#1f0706]/60 to-[#290907]/85" />
 
-        <div className="relative z-10 max-w-3xl mx-auto px-5">
-          <div className="flex items-center justify-center gap-3 mb-2.5">
-            <span className="w-8 h-px bg-red-400" />
-            <p className="text-xs uppercase tracking-[0.24em] text-red-300 font-semibold">
+        <div className="relative z-10 max-w-3xl mx-auto px-4 sm:px-5">
+          <div className="flex items-center justify-center gap-2.5 sm:gap-3 mb-2.5">
+            <span className="w-6 sm:w-8 h-px bg-red-400 shrink-0" />
+            <p className="text-[10px] sm:text-xs uppercase tracking-[0.16em] sm:tracking-[0.24em] text-red-300 font-semibold">
               {settings.restaurantName}
             </p>
-            <span className="w-8 h-px bg-red-400" />
+            <span className="w-6 sm:w-8 h-px bg-red-400 shrink-0" />
           </div>
-          <h1 className="font-sans text-4xl sm:text-5xl font-bold tracking-tight">
+          <h1 className="font-sans text-3xl sm:text-5xl font-bold tracking-tight">
             Our Full Menu
           </h1>
-          <p className="mt-3 text-sm sm:text-base text-stone-200">
+          <p className="mt-3 text-xs sm:text-base text-stone-200">
             Indian, Chinese, Mughlai, Tandooris &amp; Sweets &mdash; freshly prepared to order.
           </p>
         </div>
       </section>
 
-      <main className="flex-1 py-12 max-w-7xl mx-auto px-5 sm:px-8 w-full">
+      <main className="flex-1 py-8 sm:py-12 max-w-7xl mx-auto px-4 sm:px-8 w-full">
         {/* Elevated Filter Bar */}
-        <div className="bg-white border border-stone-200/90 rounded-2xl p-4 sm:p-5 shadow-xs mb-12 flex flex-col lg:flex-row lg:items-center justify-between gap-4">
-          <div className="flex items-center gap-2 overflow-x-auto pb-1 lg:pb-0">
+        <div className="bg-white border border-stone-200/90 rounded-2xl p-3.5 sm:p-5 shadow-xs mb-10 sm:mb-12 flex flex-col lg:flex-row lg:items-center justify-between gap-3.5 sm:gap-4">
+          <div className="flex items-center gap-2 overflow-x-auto lg:flex-wrap [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
             {categories.map((cat) => (
               <button
                 key={cat}
                 type="button"
                 onClick={() => setSelectedCategory(cat)}
-                className={`shrink-0 px-4 py-2 rounded-lg text-xs sm:text-sm font-semibold transition-colors cursor-pointer ${
+                className={`shrink-0 px-3.5 py-1.5 sm:px-4 sm:py-2 rounded-full text-xs sm:text-sm font-semibold transition-colors cursor-pointer ${
                   selectedCategory === cat
                     ? 'bg-red-700 text-white shadow-xs'
                     : 'bg-stone-100 text-stone-700 hover:bg-stone-200'
@@ -150,7 +152,7 @@ export default function MenuPage() {
                         {/* Dish Image */}
                         <Link
                           to={`/menu/${item.id}`}
-                          className="w-24 h-24 sm:w-28 sm:h-28 rounded-lg overflow-hidden bg-stone-100 shrink-0 block"
+                          className="w-20 h-20 sm:w-28 sm:h-28 rounded-xl overflow-hidden bg-stone-100 shrink-0 block"
                         >
                           <img
                             src={item.image}
@@ -163,9 +165,9 @@ export default function MenuPage() {
                         {/* Dish Details */}
                         <div className="flex-1 min-w-0">
                           <div className="flex items-start justify-between gap-2">
-                            <div className="flex items-center gap-2 min-w-0">
+                            <div className="flex items-start gap-2 min-w-0">
                               <span
-                                className={`w-3.5 h-3.5 border flex items-center justify-center shrink-0 ${
+                                className={`mt-1 w-3.5 h-3.5 border flex items-center justify-center shrink-0 ${
                                   item.isVeg
                                     ? 'border-emerald-700'
                                     : 'border-rose-700'
@@ -180,7 +182,7 @@ export default function MenuPage() {
                               </span>
                               <Link
                                 to={`/menu/${item.id}`}
-                                className="font-sans font-bold text-stone-900 hover:text-red-700 transition-colors text-base truncate"
+                                className="font-sans font-bold text-stone-900 hover:text-red-700 transition-colors text-sm sm:text-base leading-snug break-words"
                               >
                                 {item.name}
                               </Link>

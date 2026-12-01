@@ -126,6 +126,19 @@ export default function Footer() {
             </ul>
           </div>
         </div>
+
+        {/* Designed & Developed Credit */}
+        <div className="mt-10 border-t border-stone-200/80 pt-6 text-center text-xs text-stone-500">
+          Designed &amp; Developed by{' '}
+          <a
+            href="https://bhoomitechzone.in/"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="font-semibold text-red-700 hover:text-red-800 hover:underline transition-colors"
+          >
+            Bhoomitech Zone
+          </a>
+        </div>
       </div>
     </footer>
   );

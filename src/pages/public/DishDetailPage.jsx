@@ -303,8 +303,8 @@ export default function DishDetailPage() {
                       />
                     </div>
                     <div className="p-4">
-                      <div className="flex items-center justify-between gap-2">
-                        <h3 className="truncate font-sans text-sm font-bold text-stone-900 group-hover:text-red-700 transition-colors">
+                      <div className="flex items-start justify-between gap-2">
+                        <h3 className="font-sans text-sm font-bold text-stone-900 group-hover:text-red-700 transition-colors leading-snug">
                           {rel.name}
                         </h3>
                         <span className="shrink-0 text-sm font-bold text-red-700">

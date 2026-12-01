@@ -42,7 +42,7 @@ export default function LocationPage() {
       <Navbar />
 
       {/* 1. Warm Crimson Hero Banner */}
-      <section className="relative pt-36 pb-20 bg-[#240907] text-white text-center overflow-hidden">
+      <section className="relative pt-28 sm:pt-36 pb-14 sm:pb-20 bg-[#240907] text-white text-center overflow-hidden">
         <img
           src="/visit-dining.jpg"
           alt={settings.restaurantName}
@@ -62,7 +62,7 @@ export default function LocationPage() {
             Location &amp; Directions
           </h1>
           <p className="mt-3 text-sm sm:text-base text-stone-200 max-w-xl mx-auto leading-relaxed">
-            Ram Pur, Nayachak, Bihar 813222 &mdash; nestled inside a peaceful 100+ tree mango orchard near Kahalgaon.
+            {settings.address} &mdash; nestled inside a peaceful 100+ tree mango orchard near Kahalgaon.
           </p>
         </div>
       </section>
@@ -77,7 +77,7 @@ export default function LocationPage() {
                 <span>01 • Address</span>
               </div>
               <p className="font-sans text-base font-bold text-stone-900 leading-snug">
-                Ram Pur, Nayachak, Bihar 813222
+                {settings.address}
               </p>
               <p className="text-xs text-stone-500 mt-1.5">
                 Google Plus Code: <span className="font-mono text-stone-700">78J7+C7 Ram Pur</span>

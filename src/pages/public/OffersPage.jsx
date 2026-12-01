@@ -67,7 +67,7 @@ export default function OffersPage() {
       <Navbar />
 
       {/* 1. Warm Crimson Hero Banner (No heavy black, no jagged divider) */}
-      <section className="relative pt-36 pb-20 bg-[#240907] text-white text-center overflow-hidden">
+      <section className="relative pt-28 sm:pt-36 pb-14 sm:pb-20 bg-[#240907] text-white text-center overflow-hidden">
         <img
           src="/visit-dining.jpg"
           alt={settings.restaurantName}

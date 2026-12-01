@@ -22,7 +22,7 @@ export function RestaurantProvider({ children }) {
     }
   }, [settings, setSettings]);
   const [menuItems, setMenuItems] = useLocalStorage(
-    'moonlight_menu_v15',
+    'moonlight_menu_v16',
     INITIAL_MENU_ITEMS
   );
 
@@ -32,7 +32,7 @@ export function RestaurantProvider({ children }) {
     }
   }, [menuItems.length, setMenuItems]);
   const [offers, setOffers] = useLocalStorage(
-    'moonlight_offers_v2',
+    'moonlight_offers_v4',
     INITIAL_OFFERS
   );
 

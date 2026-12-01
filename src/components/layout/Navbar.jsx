@@ -38,19 +38,19 @@ export default function Navbar() {
     <header
       className={`fixed top-0 inset-x-0 z-50 transition-all duration-300 text-white ${
         glassOnLight
-          ? 'bg-black/35 backdrop-blur-md py-3.5 border-b border-white/10'
-          : 'bg-transparent py-5'
+          ? 'bg-[#1f0706]/95 backdrop-blur-md py-3 border-b border-white/10 shadow-sm'
+          : 'bg-transparent py-4 sm:py-5'
       }`}
     >
-      <div className="max-w-7xl mx-auto px-5 sm:px-8 flex items-center justify-between">
+      <div className="max-w-7xl mx-auto px-4 sm:px-8 flex items-center justify-between gap-2">
         {/* Brand Logo + Wordmark */}
-        <Link to="/" className="flex items-center gap-3 group">
+        <Link to="/" className="flex items-center gap-2.5 sm:gap-3 group min-w-0">
           <img
             src="/logo2.png"
             alt={settings.restaurantName}
-            className="w-10 h-10 rounded-md object-contain shrink-0"
+            className="w-9 h-9 sm:w-10 sm:h-10 rounded-md object-contain shrink-0"
           />
-          <span className="block font-display text-lg sm:text-xl font-semibold tracking-tight leading-none text-white drop-shadow-xs">
+          <span className="block font-display text-sm sm:text-xl font-semibold tracking-tight leading-none text-white drop-shadow-xs truncate">
             {settings.restaurantName}
           </span>
         </Link>

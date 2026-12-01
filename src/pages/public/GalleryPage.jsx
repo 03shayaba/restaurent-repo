@@ -26,7 +26,7 @@ export default function GalleryPage() {
       <Navbar />
 
       {/* Warm Crimson Banner */}
-      <section className="relative pt-36 pb-20 bg-[#240907] text-white text-center overflow-hidden">
+      <section className="relative pt-28 sm:pt-36 pb-14 sm:pb-20 bg-[#240907] text-white text-center overflow-hidden">
         <img
           src="/visit-dining.jpg"
           alt={settings.restaurantName}
@@ -124,14 +124,6 @@ export default function GalleryPage() {
                         <Play className="w-5 h-5 fill-current ml-0.5" />
                       </span>
                     </div>
-                  </div>
-                  <div className="mt-2.5 flex items-center justify-between">
-                    <h3 className="text-sm font-medium text-stone-900">
-                      {vid.title}
-                    </h3>
-                    <span className="text-xs text-red-700 font-medium">
-                      {vid.category}
-                    </span>
                   </div>
                 </button>
               ))}

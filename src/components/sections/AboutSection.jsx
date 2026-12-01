@@ -29,7 +29,7 @@ export default function AboutSection() {
             </div>
 
             <h2 className="font-sans text-3xl sm:text-4xl font-bold text-stone-900 leading-tight">
-              Rooted in <span className="text-red-700">Nature</span> &amp; Warm Hospitality
+              Welcome to <span className="text-red-700">Moon Light</span> The Farm Retreat
             </h2>
 
             <p className="mt-4 text-sm sm:text-base text-stone-600 leading-relaxed">

@@ -119,12 +119,6 @@ export default function GallerySection() {
                     <Play className="ml-0.5 h-5 w-5 fill-current" />
                   </span>
                 </div>
-                <div className="absolute bottom-3 left-3 right-3 flex items-center justify-between text-xs text-white">
-                  <span className="font-semibold drop-shadow">{vid.title}</span>
-                  <span className="rounded bg-black/60 px-2 py-0.5 text-[10px] uppercase">
-                    Video
-                  </span>
-                </div>
               </button>
             ))}
           </div>
