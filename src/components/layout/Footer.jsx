@@ -136,7 +136,7 @@ export default function Footer() {
             rel="noopener noreferrer"
             className="font-semibold text-red-700 hover:text-red-800 hover:underline transition-colors"
           >
-            Bhoomitech Zone
+            Bhoomi Techzone Pvt. Ltd.
           </a>
         </div>
       </div>
