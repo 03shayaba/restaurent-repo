@@ -25,8 +25,7 @@ export const INITIAL_SITE_SETTINGS = {
   email: 'moonlightthefarmretreat@gmail.com',
   address: 'Lalokitta, Rampur, Via- Mathurapur, District- Bhagalpur (Bihar) Pin- 813222',
   openingHours: [
-    { days: 'Mon – Thu', hours: '9:00 AM – 9:00 PM' },
-    { days: 'Fri – Sun', hours: '9:00 AM – 9:00 PM' },
+    { days: 'Mon – Sun', hours: '9:00 AM – 9:00 PM' },
     { days: 'Events & Stay', hours: 'Open by Booking' },
   ],
   mapEmbedUrl:
