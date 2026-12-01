@@ -1,5 +1,5 @@
 export const INITIAL_SITE_SETTINGS = {
-  version: 13,
+  version: 14,
   restaurantName: 'Moon Light The Farm Retreat',
   tagline: "Let's be your host for exotic cuisines.",
   currency: '₹',
@@ -25,8 +25,8 @@ export const INITIAL_SITE_SETTINGS = {
   email: 'moonlightthefarmretreat@gmail.com',
   address: 'Lalokitta, Rampur, Via- Mathurapur, District- Bhagalpur (Bihar) Pin- 813222',
   openingHours: [
-    { days: 'Mon – Thu', hours: '10:00 AM – 10:00 PM' },
-    { days: 'Fri – Sun', hours: '10:00 AM – 11:00 PM' },
+    { days: 'Mon – Thu', hours: '9:00 AM – 9:00 PM' },
+    { days: 'Fri – Sun', hours: '9:00 AM – 9:00 PM' },
     { days: 'Events & Stay', hours: 'Open by Booking' },
   ],
   mapEmbedUrl:
